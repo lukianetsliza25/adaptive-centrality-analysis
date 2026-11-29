@@ -1,0 +1,18 @@
+
+# Локальні набори даних SNAP
+data/
+
+# Тимчасові файли Python
+__pycache__/
+*.py[cod]
+
+# Віртуальне середовище
+.venv/
+venv/
+
+# Тимчасові файли Jupyter
+.ipynb_checkpoints/
+
+# Системні файли
+.DS_Store
+Thumbs.db

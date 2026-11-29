@@ -140,7 +140,7 @@ adaptive-centrality-analysis/
 
 
 
-git clone https://github.com/USERNAME/adaptive-centrality-analysis.git
+git clone https://github.com/lukianetsliza25/adaptive-centrality-analysis.git
 
 
 

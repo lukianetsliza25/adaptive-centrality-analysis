@@ -1,0 +1,5 @@
+networkx>=2.8
+numpy
+pandas
+scipy
+ipython
